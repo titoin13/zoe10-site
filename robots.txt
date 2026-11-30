@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://titoin13.github.io/zoe10-site/sitemap.xml
